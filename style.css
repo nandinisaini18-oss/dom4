@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+section{
+    height: 100%;
+    width: 30%;
+    background-color:white ;
+    margin: auto;
+    border-radius: 10px;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+.all-reels{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    gap: 20px;
+    
+}
+section::-webkit-scrollbar{
+    display: none;
+}
+.reel{
+   height: 100%;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    position: relative;
+    padding-bottom: 20px;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+.reel video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.bottom{
+    height: 15%;
+    width: 100%;
+    background-color: transparent;
+    position: absolute;
+    bottom: 0%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.bottom img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+.bottom h1{
+    font-size: 20px;
+    color: white;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+.bottom h2{
+    font-size: 15px;
+    color: black;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 30px;
+    padding-left: 40px;
+    font-weight: 500;
+}
+button{
+    font-size: 15px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:active{
+    scale: 0.8;
+}
+.right{
+    height: 40%;
+    width:15%;
+    position: absolute;
+    right: 0%;
+    top: 50%;
+    /* background-color: black; */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    gap: 15px;
+}
+.right h6{
+    font-size: 15px;
+}
